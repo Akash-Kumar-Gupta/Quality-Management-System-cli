@@ -1,0 +1,4 @@
+com\qms\rules\api\QualityRule.class
+com\qms\rules\builtin\BuiltinRulesProvider.class
+com\qms\rules\api\RuleResult.class
+com\qms\rules\spi\QualityRuleProvider.class

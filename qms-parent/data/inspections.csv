@@ -1,0 +1,5 @@
+﻿productId,productType,lengthMm,defectCount,temperatureC
+P1001,A,100,0,22.5
+P1002,B,99.3,1,23.2
+P1003,A,102,3,21.8
+P1004,C,98.7,2,24

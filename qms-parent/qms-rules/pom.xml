@@ -1,0 +1,39 @@
+
+<!-- qms-parent/qms-rules/pom.xml -->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.qms</groupId>
+    <artifactId>qms-parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath>..</relativePath>
+  </parent>
+
+  <artifactId>qms-rules</artifactId>
+  <packaging>jar</packaging>
+  <name>qms-rules</name>
+
+  <dependencies>
+    <!-- ✅ Required: rules uses InspectionRecord and ConfigLoader from core -->
+    <dependency>
+      <groupId>com.qms</groupId>
+      <artifactId>qms-core</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+
+    <!-- Logging (API only is fine for rules) -->
+    <dependency>
+      <groupId>org.apache.logging.log4j</groupId>
+      <artifactId>log4j-api</artifactId>
+    </dependency>
+
+    <!-- (optional) tests -->
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>
+

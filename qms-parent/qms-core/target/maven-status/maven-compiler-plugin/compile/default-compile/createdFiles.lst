@@ -1,0 +1,3 @@
+com\qms\core\model\InspectionRecord.class
+com\qms\core\config\ConfigLoader.class
+com\qms\core\csv\CsvUtil.class
